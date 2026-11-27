@@ -1,4 +1,3 @@
-# redesigned-lamp
 <div align="center">
   <h1>Hi there! 👋 I'm a Software Engineer, Analyst & Researcher</h1>
   <p><i>From low-level optimization in Assembly to complex enterprise architectures and searching for the Theory of Everything.</i></p>
@@ -38,8 +37,9 @@
 ---
 
 ### 📫 Get in Touch
-* **Telegram:** [@your_username](https://t.me)
-* **Email:** your.email@example.com
+* **Site:** http://euler-kernel.com/
+* **Telegram:** [@Winston_wolfe_ltd](https://t.me)
+* **Email:** ma5ter@inbox.ru
 
 ---
 
