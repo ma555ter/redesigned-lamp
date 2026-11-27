@@ -44,5 +44,5 @@
 ---
 
 <div align="center">
-  <sub><i>"These violent delights have violent ends ©"</i></sub>
+  <sub><i>"These violent delights have violent ends" ©</i></sub>
 </div>
